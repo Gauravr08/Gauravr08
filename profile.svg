@@ -1,0 +1,30 @@
+﻿<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 246" width="1040" height="246" role="img" aria-labelledby="title">
+<title id="title">Gaurav — AI and backend engineering</title>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#91bcda" opacity=".22"/></pattern>
+  <linearGradient id="bg"><stop stop-color="#0b1324"/><stop offset="1" stop-color="#112f42"/></linearGradient>
+  <g id="node"><circle r="13" fill="#103948" stroke="#65ead5" stroke-width="2"/><circle r="4" fill="#65ead5"/></g>
+</defs>
+<rect width="1040" height="246" rx="18" fill="url(#bg)"/>
+<rect x="460" width="580" height="246" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="52" y="59" font-size="17" letter-spacing="4" fill="#65ead5" font-weight="bold">@GAURAVR08</text>
+  <text x="48" y="144" font-size="80" font-weight="bold" fill="#f0f7ff">Hi, I'm Gaurav<tspan fill="#65ead5">.</tspan></text>
+  <text x="52" y="197" font-size="28" fill="#bdd0e5">AI &amp; backend engineering</text>
+</g>
+<g fill="none" stroke="#66cabc" stroke-width="2.5">
+  <path d="M605 123H797M670 123C728 123 692 47 752 47H884Q922 47 922 85V123H977M670 123C728 123 692 199 752 199H884Q922 199 922 161V123H797"/>
+  <path d="M818 47V199" stroke-dasharray="5 6"/>
+  <circle cx="818" cy="123" r="48" opacity=".35"/>
+  <rect x="788" y="93" width="60" height="60" rx="15" fill="#143b50"/>
+  <path d="M800 122l12 12 23-24" stroke="#8afae2" stroke-width="5"/>
+</g>
+<use xlink:href="#node" x="625" y="123"/>
+<use xlink:href="#node" x="670" y="123"/>
+<use xlink:href="#node" x="752" y="47"/>
+<use xlink:href="#node" x="884" y="47"/>
+<use xlink:href="#node" x="752" y="199"/>
+<use xlink:href="#node" x="884" y="199"/>
+<use xlink:href="#node" x="922" y="123"/>
+<use xlink:href="#node" x="977" y="123"/>
+</svg>
